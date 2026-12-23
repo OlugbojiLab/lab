@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Research | Olugboji Lab</title>
+<meta name="description" content="Understanding how our planet works means learning to see what is unseen and hear what is unheard.">
+<link rel="icon" href="../assets/logo.png">
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Lato,"Helvetica Neue",Helvetica,Arial,sans-serif;color:#444;background:#fff;
+  -webkit-text-size-adjust:100%}
+a{color:#1f4e9a}
+.labhdr{display:flex;flex-wrap:wrap;align-items:center;gap:.6em 1.1em;padding:.7em 20px;
+  border-bottom:1px solid #dfe5ee;background:#fff}
+.labhdr img{display:block;width:56px;height:56px}
+.labbrand{display:flex;flex-direction:column;min-width:0;flex:1 1 22em}
+.labt{font-size:1.32em;font-weight:700;color:#1d2733;text-decoration:none;line-height:1.2}
+.labtag{font-size:.84em;color:#5f6b7a;line-height:1.3;margin-top:.15em}
+.labnav{display:flex;flex-wrap:wrap;gap:.2em .9em;font-size:.9em;flex:0 1 100%}
+.labnav a{color:#1f4e9a;text-decoration:none;padding:.15em 0;border-bottom:2px solid transparent}
+.labnav a:hover{border-bottom-color:#dfe5ee}
+.labnav a[aria-current=page]{font-weight:700;border-bottom-color:#1f4e9a}
+@media(min-width:1000px){.labnav{flex:0 1 auto;justify-content:flex-end}}
+.labmain{max-width:1180px;margin:0 auto;padding:14px 20px 8px}
+.labmain>h1{color:#1f4e9a;font-size:1.75em;margin:.4em 0 .5em}
+.labftr{border-top:1px solid #dfe5ee;margin-top:1.6em;padding:1em 20px 2em;background:#f5f8fc}
+.labftr p{max-width:1180px;margin:0 auto;font-size:.82em;color:#5f6b7a;line-height:1.5}
+.labland{max-width:1180px;margin:0 auto;padding:26px 20px 10px}
+.labland .hero{display:flex;flex-wrap:wrap;align-items:center;gap:1.2em}
+.labland .hero img{width:132px;height:132px}
+.labland h1{font-size:2.1em;color:#1d2733;margin:0 0 .2em;line-height:1.15}
+.labland .tg{font-size:1.02em;color:#1f4e9a;margin:.1em 0 .7em}
+.labland .lead{font-size:1.02em;color:#333;max-width:60em;line-height:1.55}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:.9em;margin:1.6em 0 1em}
+.card{border:1px solid #dfe5ee;border-radius:10px;padding:.85em 1em;background:#fff;
+  display:flex;flex-direction:column;text-decoration:none}
+.card:hover{border-color:#1f4e9a}
+.card b{color:#1f4e9a;font-size:1.06em;margin-bottom:.3em}
+.card span{color:#5f6b7a;font-size:.88em;line-height:1.45}
+.nf{max-width:1180px;margin:0 auto;padding:30px 20px}
+</style>
+</head>
+<body>
+<header class="labhdr">
+<a href="../index.html"><img src="../assets/logo.png" alt="Olugboji Lab logo" width="56" height="56"></a>
+<div class="labbrand"><a class="labt" href="../index.html">Planetary Imaging &amp; Earth Hazards</a><span class="labtag">Sensing, Signals &amp; Algorithms: Tolulope Olugboji (Principal Investigator)</span></div>
+<nav class="labnav">
+<a href="../research/" aria-current="page">Research</a>
+<a href="../publications/">Publications</a>
+<a href="../projects/">Projects</a>
+<a href="../software/">Software</a>
+<a href="../open-data/">Open Data</a>
+<a href="../teaching/">Teaching</a>
+<a href="../talks/">Talks</a>
+<a href="../lightboard/">Lightboard</a>
+<a href="../outreach/">Outreach</a>
+<a href="../careers/">Careers</a>
+<a href="../news/">News</a>
+</nav>
+</header>
+<main class="labmain">
+<h1>Research</h1>
+<div class="tmo-soft tmo-research">
+<style>
+body:has(.tmo-soft) #secondary{display:none}
+body:has(.tmo-soft) #primary{width:100%;float:none}
+.tmo-soft{--b:#1f4e9a;--m:#5f6b7a;--ln:#dfe5ee;--bg:#f5f8fc;font-size:15px;line-height:1.5;container-type:inline-size}
+.tmo-soft .intro{color:var(--m);margin:.2em 0 .9em;max-width:60em}
+.tmo-soft h2{font-size:1.3em;margin:1.6em 0 .3em;color:var(--c,var(--b));border-bottom:2px solid var(--ln);padding-bottom:.25em}
+.tmo-soft .si{color:var(--m);margin:.1em 0 .7em;font-size:.92em}
+.tmo-soft .smap{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:.6em;margin:.4em 0 1.2em}
+.tmo-soft .sm{border:1px solid var(--ln);border-top:4px solid var(--c);border-radius:8px;padding:.5em .7em;background:#fff}
+.tmo-soft .smt{font-size:.78em;font-weight:700;color:var(--c);text-transform:uppercase;letter-spacing:.03em;margin-bottom:.3em}
+.tmo-soft .sm a{display:inline-block;margin:.15em .35em .15em 0;padding:.05em .6em;border-radius:999px;border:1px solid var(--c);color:var(--c);text-decoration:none;font-size:.85em}
+.tmo-soft .sm a:hover{background:var(--c);color:#fff}
+.tmo-soft .hero{display:grid;grid-template-columns:1fr;border:1px solid var(--ln);border-left:6px solid var(--c);border-radius:12px;overflow:hidden;background:#fff;margin:.4em 0 .6em}
+.tmo-soft .hi{background:#fff;display:flex;align-items:center;justify-content:center;padding:10px}
+.tmo-soft .hi img{max-width:100%;height:auto;display:block}
+.tmo-soft .hb{padding:.9em 1.1em 1.1em}
+.tmo-soft .hk{font-size:.75em;font-weight:700;color:var(--c);text-transform:uppercase;letter-spacing:.04em}
+.tmo-soft .hn{font-size:1.6em;font-weight:700;color:#1d2733;line-height:1.2;margin-top:.1em}
+.tmo-soft .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:.9em}
+.tmo-soft .tool{border:1px solid var(--ln);border-top:4px solid var(--c);border-radius:10px;padding:.75em .9em .85em;background:#fff;display:flex;flex-direction:column}
+.tmo-soft .th{display:flex;flex-direction:column}
+.tmo-soft .tn{font-weight:700;font-size:1.12em;color:#1d2733}
+.tmo-soft .tf{font-size:.8em;color:var(--m);font-style:italic;line-height:1.35}
+.tmo-soft .td{margin:.45em 0 .35em;font-size:.93em;color:#333}
+.tmo-soft .tm{font-size:.78em;color:var(--m);margin-bottom:.45em}
+.tmo-soft .tb{margin-top:auto;display:flex;flex-wrap:wrap;gap:.35em}
+.tmo-soft .btn{display:inline-block;font-size:.8em;padding:.2em .65em;border:1px solid var(--ln);border-radius:6px;text-decoration:none;background:var(--bg);line-height:1.4}
+.tmo-soft .btn:hover{border-color:var(--c,var(--b))}
+.tmo-soft .btn.pri{background:var(--c);border-color:var(--c);color:#fff}
+.tmo-soft .dk{display:flex;align-items:center;gap:.5em;margin-top:.7em;background:#1d2733;color:#e6edf3;border-radius:8px;padding:.45em .6em;flex-wrap:wrap}
+.tmo-soft .dk .dl{font-size:.72em;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:#9fb3c8}
+.tmo-soft .dk code{font-family:SFMono-Regular,Menlo,Consolas,monospace;font-size:.82em;color:#e6edf3;background:none;flex:1 1 auto;overflow-wrap:anywhere}
+.tmo-soft .dk .cp{margin:0;font:inherit;font-size:.75em;padding:.15em .6em;border-radius:5px;border:1px solid #9fb3c8;background:transparent;color:#e6edf3;cursor:pointer;line-height:1.5;text-transform:none;box-shadow:none;height:auto;width:auto}
+.tmo-soft .gh{display:flex;flex-wrap:wrap;align-items:center;gap:.4em 1em;border:1px solid var(--ln);border-radius:10px;padding:.8em 1em;text-decoration:none;background:var(--bg)}
+.tmo-soft .gh:hover{border-color:#24292f}
+.tmo-soft .ghn{font-weight:700;color:#24292f;font-size:1.05em}
+.tmo-soft .ghd{color:var(--m);font-size:.9em;flex:1 1 16em}
+.tmo-soft .gha{font-weight:600;color:#24292f}
+.tmo-soft .foot{font-size:.82em;color:var(--m);margin-top:1.4em}
+@container (min-width:760px){.tmo-soft .hero{grid-template-columns:minmax(0,1.05fr) minmax(0,1fr)}.tmo-soft .hi{border-right:1px solid var(--ln)}}
+
+.tmo-soft .draft{display:inline-block;font-size:.68em;font-weight:700;letter-spacing:.05em;color:#fff;background:#d43f3a;border-radius:4px;padding:0 .4em;margin-left:.4em;vertical-align:middle}
+.tmo-soft .tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:.6em;margin:.6em 0 1em}
+.tmo-soft .tile{border:1px solid var(--ln);border-radius:10px;padding:.55em .8em;background:var(--bg)}
+.tmo-soft .tile b{display:block;font-size:1.55em;line-height:1.15;color:#1d2733}
+.tmo-soft .tile span{font-size:.82em;color:var(--m)}
+.tmo-soft .chiprow{display:flex;flex-wrap:wrap;align-items:baseline;gap:.3em;margin:.25em 0;font-size:.85em}
+.tmo-soft .chiprow .pl{font-size:.78em;font-weight:700;text-transform:uppercase;letter-spacing:.04em;color:var(--m);margin-right:.2em}
+.tmo-soft .chiprow a.ch{display:inline-block;padding:.02em .55em;border:1px solid var(--ln);border-radius:999px;text-decoration:none;background:#fff}
+.tmo-soft .chiprow a.ch:hover{border-color:var(--c,var(--b))}
+.tmo-soft .chiprow .nm{color:#333}
+.tmo-soft svg.ic{width:30px;height:30px;flex:0 0 30px;fill:none;stroke:#1f4e9a;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;vertical-align:middle}
+.tmo-soft h2.hi2{display:flex;align-items:center;gap:.45em}
+.tmo-soft h2.hi2 svg.ic{stroke:var(--c,#1f4e9a);width:28px;height:28px;flex-basis:28px}
+.tmo-soft .tile{display:grid;grid-template-columns:auto 1fr;column-gap:.6em;align-items:center}
+.tmo-soft .tile svg.ic{grid-row:span 2;width:34px;height:34px;flex-basis:34px}
+.tmo-soft .gal{display:grid;grid-template-columns:repeat(2,1fr);gap:6px;margin:.5em 0}
+@container (min-width:560px){.tmo-soft .gal{grid-template-columns:repeat(3,1fr)}}
+@container (min-width:900px){.tmo-soft .gal{grid-template-columns:repeat(6,1fr)}}
+.tmo-soft .gal img{width:100%;height:140px;object-fit:cover;border-radius:6px;display:block}
+.tmo-soft .hero-img{margin:.2em 0 .8em}
+.tmo-soft .hero-img img{width:100%;height:auto;border-radius:10px;display:block}
+
+.tmo-research .spine{display:grid;grid-template-columns:1fr;gap:.6em;margin:.6em 0 1.2em}
+.tmo-research .row{display:grid;grid-template-columns:1fr;gap:.6em}
+.tmo-research .sb{display:grid;grid-template-columns:auto 1fr;column-gap:.55em;align-items:center;text-decoration:none;border:1px solid var(--ln);border-left:5px solid var(--s);border-radius:10px;padding:.55em .75em;background:#fff}
+.tmo-research .sb svg.ic{grid-row:span 2;stroke:var(--s)}
+.tmo-research .sb .sn2{font-weight:700;color:var(--s);font-size:1.02em;line-height:1.25}
+.tmo-research .sb .sp{font-size:.82em;color:var(--m)}
+.tmo-research .sb:hover{border-color:var(--s)}
+.tmo-research .row.mid{position:relative}
+.tmo-research .stg{border:1px solid var(--ln);border-radius:10px;background:var(--bg);padding:.6em .8em;position:relative}
+.tmo-research .stg .dot{width:42px;height:42px;border-radius:50%;background:#1f4e9a;display:flex;align-items:center;justify-content:center;margin-bottom:.3em}
+.tmo-research .stg .dot svg.ic{stroke:#fff;width:22px;height:22px;flex-basis:22px}
+.tmo-research .sk{font-size:.72em;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--m)}
+.tmo-research .snm{font-weight:700;color:#1d2733;font-size:1.05em}
+.tmo-research .stx{font-size:.88em;margin:.25em 0 .35em;color:#333}
+.tmo-research .tls{display:flex;flex-wrap:wrap;gap:.3em}
+.tmo-research a.tc{font-size:.78em;padding:.05em .55em;border-radius:999px;border:1px solid #1f4e9a;color:#1f4e9a;text-decoration:none;background:#fff}
+.tmo-research a.tc:hover{background:#1f4e9a;color:#fff}
+@container (min-width:820px){
+.tmo-research .row{grid-template-columns:repeat(3,1fr);gap:1em}
+.tmo-research .row.top .c2{grid-column:2}
+.tmo-research .row.bot .c1{grid-column:1}
+.tmo-research .row.bot .c3{grid-column:3}
+.tmo-research .row.mid::before{content:"";position:absolute;left:0;right:14px;top:21px;height:4px;background:#8fa3b8;border-radius:2px;z-index:0}
+.tmo-research .row.mid::after{content:"";position:absolute;right:0;top:13px;border-left:16px solid #8fa3b8;border-top:10px solid transparent;border-bottom:10px solid transparent}
+.tmo-research .stg{background:transparent;border:0;padding:0 .2em;z-index:1}
+.tmo-research .row.top .sb{border-left:1px solid var(--ln);border-bottom:5px solid var(--s)}
+.tmo-research .row.bot .sb{border-left:1px solid var(--ln);border-top:5px solid var(--s)}
+}
+.tmo-research h3.pn{font-size:1.2em;margin:.1em 0 .1em;color:#1d2733;line-height:1.25;border:0;padding:0;font-weight:700}
+.tmo-research .hk{display:flex;align-items:center;gap:.4em}
+.tmo-research .hk svg.ic{width:22px;height:22px;flex-basis:22px;stroke:var(--c)}
+.tmo-research .sgrid,.tmo-research .fgrid{display:grid;grid-template-columns:1fr;gap:.9em}
+.tmo-research .strm,.tmo-research .fund{display:grid;grid-template-columns:1fr;border:1px solid var(--ln);border-top:4px solid var(--c);border-radius:10px;background:#fff;overflow:hidden}
+.tmo-research .pimg{display:flex;align-items:center;justify-content:center;background:#fff;padding:8px;border-bottom:1px solid var(--ln)}
+.tmo-research .pimg img{max-width:100%;max-height:210px;width:auto;height:auto;display:block}
+.tmo-research .pbody{padding:.7em 1em .9em}
+.tmo-research .rec{display:inline-block;margin-left:.4em;background:#c0571a;color:#fff;border-radius:999px;padding:0 .6em;letter-spacing:.03em}
+.tmo-research .tiles.ahead{grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+.tmo-research .tiles.ahead .tile{align-items:start}
+.tmo-research .tiles.ahead .tile b{font-size:1.02em;line-height:1.3;margin-bottom:.2em}
+.tmo-research .tiles.ahead .tile span{font-size:.86em;color:#333}
+.tmo-research .cta{--c:#1f4e9a;display:flex;gap:.9em;align-items:flex-start;border:1px solid var(--ln);border-left:6px solid #1f4e9a;border-radius:12px;background:#f2f6fc;padding:1em 1.1em;margin:1.4em 0 .6em}
+.tmo-research .cta>svg.ic{width:42px;height:42px;flex:0 0 42px}
+.tmo-research .cta .more{font-size:.85em;color:var(--m);margin:.6em 0 0}
+@container (min-width:760px){.tmo-research .sgrid,.tmo-research .fgrid{grid-template-columns:1fr 1fr}}
+</style>
+<p class="intro">Understanding how our planet works means learning to see what is unseen and hear what is unheard. The Olugboji Planetary Imaging and Earth Hazards Lab images Earth&#x27;s interior and listens to its earthquakes and volcanoes, turning sparse, noisy seismic and acoustic recordings into sharp maps and catalogs of Earth&#x27;s hazards and interiors.</p>
+<h2 class="hi2" style="--c:#1f4e9a"><svg class="ic" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M2 16h5l2-6 3 13 3-17 3 19 3-14 2 5h7"/></svg>One methods program, four research streams</h2>
+<p class="si">Each stage answers a harder version of the same problem: recovering reliable structure from the sparsest, noisiest recordings. Together the stages feed four research streams.</p>
+<div class="spine"><div class="row top"><a class="sb c1" href="#continental-architecture" style="--s:#1f4e9a"><svg class="ic" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><circle cx="16" cy="16" r="12"/><path d="M4 16h24"/><path d="M16 4c4.6 4 4.6 20 0 24c-4.6-4-4.6-20 0-24z"/></svg><span class="sn2">1. Continental Architecture</span><span class="sp">ADAMA → Africa collaborative → global plates</span></a><a class="sb c2" href="#oceanic-planetary-lithosphere" style="--s:#0f7c80"><svg class="ic" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><circle cx="16" cy="16" r="8"/><path d="M5.2 21.6C3.3 19 9 14 16 11.4s13.2-3 10.8.4"/><path d="M26.8 11.8c1.8 2.6-3.8 7.6-10.8 10.2S2.8 25 5.2 21.6"/></svg><span class="sn2">2. Oceanic &amp; Planetary Lithosphere</span><span class="sp">Ocean plates → Mars</span></a></div><div class="row mid"><div class="stg"><div class="dot"><svg class="ic" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M2 16h5l2-6 3 13 3-17 3 19 3-14 2 5h7"/></svg></div><div class="sk">Stage 1</div><div class="snm">Advanced Signal Denoising</div><p class="stx">Separates true signals from reverberations, multiples and noise in receiver functions and mantle precursors.</p><div class="tls"><a class="tc" href="../software/#crisp-rf">CRISP-RF</a><a class="tc" href="../software/#fader">FADER</a><a class="tc" href="../software/#rfdereverb">RFDereverb</a><a class="tc" href="../software/#sharp-ss">SHARP-SS</a></div></div><div class="stg"><div class="dot"><svg class="ic" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><rect x="9" y="9" width="14" height="14" rx="2"/><path d="M13 9V5M19 9V5M13 27v-4M19 27v-4M9 13H5M9 19H5M27 13h-4M27 19h-4"/></svg></div><div class="sk">Stage 2</div><div class="snm">AI-Powered Seismic Refinery</div><p class="stx">Physics-informed AI that turns raw vibration into high-fidelity structural information.</p><div class="tls"><a class="tc" href="../software/#akinet">AkiNet</a><a class="tc" href="../software/#iradnet">iRADnet</a></div></div><div class="stg"><div class="dot"><svg class="ic" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M2 16s5-9 14-9 14 9 14 9-5 9-14 9S2 16 2 16z"/><circle cx="16" cy="16" r="4"/></svg></div><div class="sk">Stage 3</div><div class="snm">Interpretable AI</div><p class="stx">Physically meaningful features that sort planetary signals even when labels are scarce.</p><div class="tls"><a class="tc" href="../software/#spec2vec">Spec2VEC</a></div></div></div><div class="row bot"><a class="sb c1" href="#mantle-stratification" style="--s:#7b3fa0"><svg class="ic" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M16 4L3 11l13 7 13-7z"/><path d="M3 16l13 7 13-7"/><path d="M3 21l13 7 13-7"/></svg><span class="sn2">3. Mantle Stratification</span><span class="sp">US → North America → Central Pacific</span></a><a class="sb c3" href="#ocean-soundscapes-volcanism" style="--s:#c0571a"><svg class="ic" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M5 12h5l6-5v18l-6-5H5z"/><path d="M21 11a6 6 0 0 1 0 10"/><path d="M24.5 7.5a11 11 0 0 1 0 17"/></svg><span class="sn2">4. Ocean Soundscapes &amp; Volcanism</span><span class="sp">Titan Ridge eruption → ocean soundscapes</span></a></div></div>
+<h2 class="hi2" id="streams" style="--c:#1f4e9a"><svg class="ic" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M16 4L3 11l13 7 13-7z"/><path d="M3 16l13 7 13-7"/><path d="M3 21l13 7 13-7"/></svg>Research streams</h2>
+<div class="sgrid"><article class="strm" id="continental-architecture" style="--c:#1f4e9a"><div class="pimg"><img src="../media/2026/11/pubs-cv22-22.jpg" alt="Africa&#x27;s cratons and tectonic provinces colored by age (Figure 1a of Legre and Olugboji 2025)" loading="lazy"></div><div class="pbody"><div class="hk"><svg class="ic" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><circle cx="16" cy="16" r="12"/><path d="M4 16h24"/><path d="M16 4c4.6 4 4.6 20 0 24c-4.6-4-4.6-20 0-24z"/></svg>Stream 1</div><h3 class="pn">Continental Architecture</h3><div class="tf">ADAMA → Africa collaborative → global plates</div><p class="td">Probabilistic imaging of Africa&#x27;s crust and lithosphere: the ADAMA database, a continent-wide collaboration joining seismology, geodesy and geodynamics, and the origins of intraplate stress and seismicity in West Africa.</p><div class="chiprow"><span class="pl">Key papers</span><a class="ch" href="../publications/#cv26" title="Crustal and lithospheric mantle thinning variations beneath the East African Rift System">Ajala et al. 2026, Geoscience Frontiers</a><a class="ch" href="../publications/#cv22" title="The Origins of Africa&#x27;s Upper Mantle Discontinuities">Legre &amp; Olugboji 2025, G-cubed</a><a class="ch" href="../publications/#cv18" title="The Intraplate Stress Field of West Africa">Legre et al. 2024, GRL</a><a class="ch" href="../publications/#cv16" title="Africa&#x27;s Crustal Architecture Inferred From Probabilistic and Perturbational Inversion of Ambient Noise: ADAMA">Olugboji et al. 2024, G-cubed</a></div><div class="tb"><a class="btn pri" href="../publications/#stream=Continental%20Architecture">See the papers in this stream</a></div></div></article><article class="strm" id="oceanic-planetary-lithosphere" style="--c:#0f7c80"><div class="pimg"><img src="../media/2026/11/pubs-cv31-mars.jpg" alt="Map of Mars with the seismic ray paths of two events recorded by InSight and their bounce points (Figure 1 of Zhang et al., in review)" loading="lazy"></div><div class="pbody"><div class="hk"><svg class="ic" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><circle cx="16" cy="16" r="8"/><path d="M5.2 21.6C3.3 19 9 14 16 11.4s13.2-3 10.8.4"/><path d="M26.8 11.8c1.8 2.6-3.8 7.6-10.8 10.2S2.8 25 5.2 21.6"/></svg>Stream 2</div><h3 class="pn">Oceanic &amp; Planetary Lithosphere</h3><div class="tf">Ocean plates → Mars</div><p class="td">From the sharp base of Earth&#x27;s oceanic plates, explained by grain-boundary sliding, to crustal layering on Mars from the single InSight seismometer.</p><div class="chiprow"><span class="pl">Key papers</span><a class="ch" href="../publications/#cv14" title="Lithospheric Imaging Through Reverberant Layers: Sediments, Oceans, and Glaciers">Zhang &amp; Olugboji 2023, JGR Solid Earth</a><a class="ch" href="../publications/#cv5" title="Nature of the seismic lithosphere‐asthenosphere boundary within normal oceanic mantle from high‐resolution receiver functions">Olugboji et al. 2016, G-cubed</a><a class="ch" href="../publications/#cv2" title="Structures of the oceanic lithosphere‐asthenosphere boundary: Mineral‐physics modeling and seismological signatures">Olugboji et al. 2013, G-cubed</a></div><div class="tb"><a class="btn pri" href="../publications/#stream=Oceanic%20%26%20Planetary%20Lithosphere">See the papers in this stream</a></div></div></article><article class="strm" id="mantle-stratification" style="--c:#7b3fa0"><div class="pimg"><img src="../media/2026/11/pubs-cv20-20.jpg" alt="Low-velocity layers mapped across North America above the 410 km and below the 660 km discontinuities, colored by depth (Figure 4 of Carr et al. 2025)" loading="lazy"></div><div class="pbody"><div class="hk"><svg class="ic" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M16 4L3 11l13 7 13-7z"/><path d="M3 16l13 7 13-7"/><path d="M3 21l13 7 13-7"/></svg>Stream 3</div><h3 class="pn">Mantle Stratification</h3><div class="tf">US → North America → Central Pacific</div><p class="td">Denoising tools that bring out faint layers from the upper mantle down to 800 km, including a stagnant layer of subducted oceanic crust beneath the Central Pacific.</p><div class="chiprow"><span class="pl">Key papers</span><a class="ch" href="../publications/#cv27" title="On the origin of mid-mantle discontinuities beneath the Central Pacific as revealed by long-period SS and PP precursors">Carr et al. 2026, GJI</a><a class="ch" href="../publications/#cv20" title="High-resolution mapping of North America suggests numerous low-velocity zones above and below the mantle transition zone">Carr et al. 2025, Tectonophysics</a><a class="ch" href="../publications/#cv19" title="A Taxonomy of Upper‐Mantle Stratification in the US">Carr &amp; Olugboji 2024, JGR Solid Earth</a></div><div class="tb"><a class="btn pri" href="../publications/#stream=Mantle%20Stratification">See the papers in this stream</a></div></div></article><article class="strm" id="ocean-soundscapes-volcanism" style="--c:#c0571a"><div class="pimg"><img src="../media/2026/11/pubs-cv30-30.jpg" alt="Map of the Bismarck Sea and the Titan Ridge volcano (Figure 1 of Plank et al. 2026)" loading="lazy"></div><div class="pbody"><div class="hk"><svg class="ic" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M5 12h5l6-5v18l-6-5H5z"/><path d="M21 11a6 6 0 0 1 0 10"/><path d="M24.5 7.5a11 11 0 0 1 0 17"/></svg>Stream 4</div><h3 class="pn">Ocean Soundscapes &amp; Volcanism</h3><div class="tf">Titan Ridge eruption → ocean soundscapes</div><p class="td">Seismic and hydroacoustic records that catch submarine eruptions before satellites can, and interpretable AI that sorts eruption, earthquake and other signals.</p><div class="chiprow"><span class="pl">Key papers</span><a class="ch" href="../publications/#cv30" title="Multi-disciplinary constraints on the onset and early evolution of the May 2026 Titan Ridge submarine eruption">Plank et al. 2026, Bulletin of Volcanology</a><a class="ch" href="../publications/#cv28" title="Spec2VEC: interpretable spectral representations of planetary signals in vector spaces">Swar et al. 2026, GJI</a></div><div class="tb"><a class="btn pri" href="../publications/#stream=Ocean%20Soundscapes%20%26%20Volcanism">See the papers in this stream</a></div></div></article></div>
+<h2 class="hi2" id="funded" style="--c:#0f7c80"><svg class="ic" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><circle cx="16" cy="12" r="7"/><path d="M11.6 17.4L9 28l7-4 7 4-2.6-10.6"/></svg>Actively funded research</h2>
+<div class="fgrid"><article class="fund" style="--c:#0f7c80"><div class="pimg"><img src="../media/2012/08/shat5.jpg" alt="The R/V Marcus G. Langseth at sea during the 2010 Shatsky Rise expedition in the North Pacific" loading="lazy"></div><div class="pbody"><div class="hk">NSF CAREER<span class="rec">Recruiting</span></div><h3 class="pn">Imaging the oceanic plate</h3><p class="td">Uses seismology and machine learning to image the Pacific, the largest ocean basin, from existing seismic data on a sparsely instrumented, noisy seafloor. AI-cleaned signals feed uncertainty-aware 3-D images that test how ocean plates form and evolve, and what sets the boundary between the stiff lithosphere and the weak asthenosphere.</p><div class="tb"><a class="btn pri" href="../projects/#nsf-2339370">Project details</a> <a class="btn" href="../careers/#positions">Open positions</a></div></div></article><article class="fund" style="--c:#0f7c80"><div class="pimg"><img src="../media/2020/12/RayPathsAfrica_dep587-1.gif" alt="Animation: seismic ray paths that sample Africa at 590 km depth accumulate year by year" loading="lazy"></div><div class="pbody"><div class="hk">NSF collaborative award<span class="rec">Recruiting</span></div><h3 class="pn">Africa&#x27;s crust and mantle in motion</h3><p class="td">Unusually hot mantle lies beneath Africa and the East African Rift, the most active continental rift on Earth. With Virginia Tech and Colgate, this project builds open, high-resolution models of Africa&#x27;s crust and mantle from AfricaArray seismic and GNSS data, and tests how strongly the plate is coupled to the convecting mantle below.</p><div class="tb"><a class="btn pri" href="../projects/#nsf-2438437">Project details</a> <a class="btn" href="../careers/#positions">Open positions</a></div></div></article></div>
+<h2 class="hi2" id="ahead" style="--c:#c0571a"><svg class="ic" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M2 16s5-9 14-9 14 9 14 9-5 9-14 9S2 16 2 16z"/><circle cx="16" cy="16" r="4"/></svg>New research themes</h2>
+<p class="si">The next five years extend the same methods to global scales and new worlds.</p>
+<div class="tiles ahead"><div class="tile"><svg class="ic" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><circle cx="16" cy="16" r="12"/><path d="M4 16h24"/><path d="M16 4c4.6 4 4.6 20 0 24c-4.6-4-4.6-20 0-24z"/></svg><b>A global, explainable model of Earth&#x27;s plates</b><span>A physics-guided, explainable AI model of the continental lithosphere, probabilistic at every point and consistent from regional to global scales, built with colleagues in Electrical and Computer Engineering.</span></div><div class="tile"><svg class="ic" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M5 12h5l6-5v18l-6-5H5z"/><path d="M21 11a6 6 0 0 1 0 10"/><path d="M24.5 7.5a11 11 0 0 1 0 17"/></svg><b>An atlas of terrestrial and ocean soundscapes</b><span>Interpretable AI that runs where decades of acoustic and ocean-bottom recordings live, building a searchable atlas for detecting submarine eruptions and telling geological sound from other noise.</span></div><div class="tile"><svg class="ic" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M16 4L3 11l13 7 13-7z"/><path d="M3 16l13 7 13-7"/><path d="M3 21l13 7 13-7"/></svg><b>A global map of mantle stratification</b><span>Taking CRISP-RF and SHARP-SS beyond North America and the Central Pacific toward an uncertainty-aware map of layering in Earth&#x27;s mantle.</span></div><div class="tile"><svg class="ic" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><circle cx="16" cy="16" r="8"/><path d="M5.2 21.6C3.3 19 9 14 16 11.4s13.2-3 10.8.4"/><path d="M26.8 11.8c1.8 2.6-3.8 7.6-10.8 10.2S2.8 25 5.2 21.6"/></svg><b>From Mars to the Moon</b><span>Methods proven on the sparse InSight record from Mars, ready for the next sparse seismic datasets from the Moon.</span></div></div>
+<div class="cta" id="publications"><svg class="ic" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><rect x="5" y="8" width="13" height="18" rx="1.5"/><rect x="13" y="4" width="13" height="18" rx="1.5" fill="#fff"/><path d="M16.5 9.5h6M16.5 13.5h6M16.5 17.5h4"/></svg><div><div class="hn">Explore the publications</div><p class="td">Every paper, grouped by research stream and method, with citation counts, open-access PDFs, code and data.</p>
+<div class="tb"><a class="btn pri" href="../publications/">All publications</a> <a class="btn" href="../publications/#stream=Continental%20Architecture">Continental Architecture</a> <a class="btn" href="../publications/#stream=Oceanic%20%26%20Planetary%20Lithosphere">Oceanic &amp; Planetary Lithosphere</a> <a class="btn" href="../publications/#stream=Mantle%20Stratification">Mantle Stratification</a> <a class="btn" href="../publications/#stream=Ocean%20Soundscapes%20%26%20Volcanism">Ocean Soundscapes &amp; Volcanism</a></div><p class="more">Also: <a href="../projects/">Projects</a> · <a href="../software/">Software</a> · <a href="../open-data/">Open Data</a> · <a href="../careers/">Join us</a></p></div></div>
+<p class="foot">Drawn from the lab's research statement and research plan. Updated November 2026.</p>
+</div>
+</main>
+<footer class="labftr"><p>Olugboji Lab &middot; Formerly hosted at sas.rochester.edu/ees/urseismo &middot; Contact: tolulope dot olugboji at rochester dot edu</p></footer>
+<script>(function(){function send(){var d=document.documentElement,b=document.body;var h=Math.max(d?d.scrollHeight:0,d?d.offsetHeight:0,b?b.scrollHeight:0,b?b.offsetHeight:0);try{parent.postMessage({labHeight:h},"*");}catch(e){}}window.addEventListener("load",send);window.addEventListener("resize",send);if(window.ResizeObserver&&document.body){new ResizeObserver(send).observe(document.body);}setTimeout(send,250);setTimeout(send,1000);})();</script>
+</body>
+</html>
